@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Amira</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-purple: #f8f3ff;
+            --accent-purple: #7d5ba6;
+            --dark-text: #2d2d2d;
+            --white: #ffffff;
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background-color: var(--white);
+            color: var(--dark-text);
+            scroll-behavior: smooth;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 10%;
+            background: var(--white);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: var(--accent-purple);
+        }
+
+        nav a {
+            margin-left: 25px;
+            text-decoration: none;
+            color: var(--dark-text);
+            font-size: 0.9rem;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: var(--accent-purple);
+        }
+
+        section {
+            padding: 80px 10%;
+            display: flex;
+            align-items: center;
+            gap: 50px;
+        }
+
+        #about { background-color: var(--white); }
+        #hobby { background-color: var(--primary-purple); flex-direction: row-reverse; }
+        #role-model { background-color: var(--white); }
+
+        .content { flex: 1; }
+        .image-container { flex: 1; text-align: center; }
+
+        .image-container img {
+            width: 100%;
+            max-width: 400px;
+            border-radius: 20px;
+            box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+        }
+
+        h1, h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+        }
+
+        .tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 20px;
+        }
+
+        .tag {
+            background: #eeeaff;
+            padding: 8px 15px;
+            border-radius: 8px;
+            font-size: 0.85rem;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .info-list {
+            list-style: none;
+            padding: 0;
+            margin: 20px 0;
+        }
+
+        .info-list li {
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        blockquote {
+            border-left: 4px solid var(--accent-purple);
+            background: #fdfbff;
+            padding: 20px;
+            margin: 30px 0;
+            font-style: italic;
+            border-radius: 0 10px 10px 0;
+        }
+
+        .highlight-box {
+            background: #fff9e6;
+            padding: 20px;
+            border-radius: 15px;
+            margin-top: 20px;
+            border: 1px dashed #ffd700;
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px;
+            background: var(--dark-text);
+            color: white;
+            font-size: 0.8rem;
+        }
+
+        @media (max-width: 768px) {
+            section, #hobby { flex-direction: column; padding: 40px 5%; }
+            header { flex-direction: column; gap: 15px; }
+            nav a { margin: 0 10px; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo">About Amira</div>
+    <nav>
+        <a href="#about">About Me</a>
+        <a href="#hobby">My Hobby Story</a>
+        <a href="#role-model">My Role Model</a>
+    </nav>
+</header>
+
+<section id="about">
+    <div class="image-container">
+        <img src="amira_photo.jpg" alt="Amira">
+    </div>
+    <div class="content">
+        <p>Hello, I'm Amira 💜</p>
+        <h1>About Me</h1>
+        <p>I'm Amira, a creative and curious person who loves learning new things and exploring the world around me.</p>
+        <ul class="info-list">
+            <li>📅 <strong>Age:</strong> 16</li>
+            <li>📍 <strong>Country:</strong> Egypt</li>
+            <li>🎓 <strong>Status:</strong> Student</li>
+        </ul>
+        <h3>My Hobbies</h3>
+        <div class="tags">
+            <div class="tag">📖 Reading books</div>
+            <div class="tag">🌍 Learning languages</div>
+            <div class="tag">🎵 Listening to music</div>
+            <div class="tag">🎨 Drawing</div>
+            <div class="tag">📷 Photography</div>
+        </div>
+        <p style="margin-top: 30px; font-style: italic; color: var(--accent-purple);">"Keep learning, keep growing."</p>
+    </div>
+</section>
+
+<section id="hobby">
+    <div class="image-container">
+        <img src="books_decor.jpg" alt="Reading Hobby">
+    </div>
+    <div class="content">
+        <p>✨ My Journey</p>
+        <h2>A Life Story with My Hobby</h2>
+        <p>My hobby is reading. My love for reading started when I was about 10 years old. I found an old novel in my home library, and from the first page, I was completely into a different world. Since then, reading has been my escape, my teacher, and my best companion.</p>
+        <p>Reading helps me understand people, discover new ideas, and improve myself every single day. I enjoy different kinds of books, especially motivational stories and biographies.</p>
+        <blockquote>
+            "The more that you read, the more things you will know. The more that you learn, the more places you'll go."<br>
+            <strong>— Dr. Seuss</strong>
+        </blockquote>
+    </div>
+</section>
+
+<section id="role-model">
+    <div class="image-container">
+        <img src="diane_hendricks.jpg" alt="Diane Hendricks">
+    </div>
+    <div class="content">
+        <p>🚀 My Inspiration</p>
+        <h2>My Role Model</h2>
+        <h3>Diane Hendricks</h3>
+        <p><em>Business Leader & Philanthropist</em></p>
+        <p>Diane Hendricks is an American businesswoman and the co-founder and Chairwoman of ABC Supply Co. Inc., one of the largest wholesale distributors of roofing, siding, and windows in the United States.</p>
+        <p>She started the company with her husband, Ken Hendricks, in 1982 with very little money. Through hard work, smart decisions, and strong values, they built ABC Supply into a multi-billion dollar company.</p>
+        
+        <div class="highlight-box">
+            <strong>⭐ Why I admire her</strong>
+            <p>I admire Diane Hendricks because she is a strong, successful woman who started from nothing and built something amazing. She shows that with hard work, determination, and kindness, we can achieve great things and make a positive impact on others.</p>
+        </div>
+    </div>
+</section>
+
+<footer>
+    Made with 💜 by Amira<br>
+    Keep dreaming, keep doing.
+</footer>
+
+</body>
+</html>
